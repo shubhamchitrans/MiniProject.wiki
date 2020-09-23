@@ -1,1 +1,1 @@
-Welcome to the MiniProject wiki!
+Welcome to the GLAcanteen MiniProject wiki!
